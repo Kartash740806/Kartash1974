@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: LTC Автосвет",
+  "description": "Цифровой каталог автосвета для легковых (12V) и грузовых (24V) автомобилей с интеграцией Telegram Mini App и админ-панелью.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

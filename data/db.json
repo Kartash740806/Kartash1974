@@ -1,0 +1,155 @@
+{
+  "products": [
+    {
+      "id": "prod_ltc_compact_3.0",
+      "title": "Bi-LED линзы LTC Compact 3.0",
+      "price": 14500,
+      "description": "Компактные светодиодные модули 3 дюйма с двойным чипом и ультрасовременной оптикой. Характеризуются высокой яркостью, ровной светотеневой границей, а также широким и плотным пучком света. Эффективно работают в любых погодных условиях и отлично заменяют штатный свет в легковых полупроводниковых фарах.",
+      "category": "12V",
+      "power": "55W (ближний) / 65W (дальний)",
+      "chips": "Genesis Custom LED Dual Chip",
+      "compatibility": "Ford Focus 2/3, Kia Rio 3/4, Hyundai Solaris, Toyota RAV4, Mazda 6",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "prod_ltc_heavy_duty_24v",
+      "title": "Bi-LED линзы LTC Heavy Duty 24V",
+      "price": 18900,
+      "description": "Сверхмощный светодиодный модуль, созданный специально для суровых условий эксплуатации в коммерческом транспорте. Оснащен усиленным драйвером для работы от бортовой сети 24 Вольта с надежными медными тепловыми трубками радиатора и чипами повышенной термостойкости. Гарантирует превосходную видимость на трассе.",
+      "category": "24V",
+      "power": "60W (ближний) / 70W (дальний)",
+      "chips": "OSRAM Ostar Headlamp Professional",
+      "compatibility": "Volvo FH/FM, Scania R/S, DAF XF, Mercedes-Benz Actros, КАМАЗ Neo",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1601584115197-04ecc0da31d7?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "prod_ltc_ultra_h7",
+      "title": "Светодиодные лампы LTC Ultra H7",
+      "price": 4200,
+      "description": "Серия ламп премиум-класса с гибридной системой охлаждения (активный вентилятор + медная плата). Благодаря невероятно широкому диапазону входящего напряжения (9-32V) идеально подходят как для легковых седанов, так и для суровых магистральных тягачей. Дают чистый белый свет 5500K без мерцания.",
+      "category": "Universal",
+      "power": "45W на лампу",
+      "chips": "LTC Smart CSP Core 3570",
+      "compatibility": "Универсальный разъем H7 (Легковые и грузовые автомобили)",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "prod_ltc_fog_3.0",
+      "title": "Двухрежимные LED ПТФ LTC Fog 3.0",
+      "price": 7500,
+      "description": "Универсальные противотуманные фары диаметром 3 дюйма с двумя режимами свечения: холодный белый свет (5500K) для ясной погоды и теплый лимонно-желтый (3000K) для сильного тумана, дождя или снегопада. Переключение режимов производится простым включением/выключением штатной кнопки ПТФ.",
+      "category": "12V",
+      "power": "35W / 40W",
+      "chips": "LTC Multi-color Custom LED",
+      "compatibility": "Lada Vesta/Granta, Toyota Camry, Toyota Land Cruiser, Nissan X-Trail, Lexus RX",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "prod_ltc_truck_h4",
+      "title": "Лампы LTC Truck Line H4 24V",
+      "price": 4800,
+      "description": "Набор ламп головного света с цоколем H4, оптимизированный для работы в грузовиках при повышенном вибрационном и термическом фоне. Четкая граница ближнего света исключает ослепление встречных водителей, а мощный режим дальнего света позволяет безопасно контролировать загородную трассу ночью.",
+      "category": "24V",
+      "power": "50W / 55W",
+      "chips": "LTC Heavy Duty CSP Chip",
+      "compatibility": "Грузовые автомобили с цоколем H4 (MAN, Scania, Isuzu, ГАЗон Next)",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&q=80&w=600"
+    },
+    {
+      "id": "prod_ltc_neon_t10",
+      "title": "Светодиоды T10 LTC Neon W5W",
+      "price": 950,
+      "description": "Премиальные светодиоды в габариты, подсветку номера или салон. Работают в широком диапазоне напряжения (12-24V) благодаря встроенному интеллектуальному стабилизатору (IC Driver) и обманке Canbus, исключающей ошибки на приборной панели большинства современных автомобилей.",
+      "category": "Universal",
+      "power": "5W",
+      "chips": "Samsung SMD 3030",
+      "compatibility": "Любые посадочные места под цоколь T10/W5W (12-24V)",
+      "is_active": true,
+      "imageUrl": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&q=80&w=600"
+    }
+  ],
+  "users": [
+    {
+      "telegramId": "12345678",
+      "firstName": "Александр (Demo)",
+      "username": "shura_demo",
+      "firstActiveAt": "2026-06-10T03:00:53.421Z",
+      "lastActiveAt": "2026-06-11T03:00:53.421Z"
+    },
+    {
+      "telegramId": "6314291903",
+      "firstName": "Менеджер LTC",
+      "firstActiveAt": "2026-06-11T03:21:36.397Z",
+      "lastActiveAt": "2026-06-11T03:21:36.397Z"
+    },
+    {
+      "telegramId": "87654321",
+      "firstName": "Александр",
+      "username": "shura_lights_dev",
+      "firstActiveAt": "2026-06-11T03:21:36.397Z",
+      "lastActiveAt": "2026-06-11T03:21:36.397Z"
+    }
+  ],
+  "admins": [
+    {
+      "telegramId": "12345678",
+      "firstName": "Александр (Demo)",
+      "username": "shura_demo",
+      "role": "superadmin",
+      "createdAt": "2026-06-11T03:00:53.421Z"
+    },
+    {
+      "telegramId": "6314291903",
+      "firstName": "Менеджер LTC",
+      "role": "superadmin",
+      "createdAt": "2026-06-11T03:21:13.501Z"
+    },
+    {
+      "telegramId": "87654321",
+      "firstName": "Тестовый Разработчик",
+      "username": "dev_reviewer",
+      "role": "superadmin",
+      "createdAt": "2026-06-11T03:21:13.501Z"
+    }
+  ],
+  "trackingLinks": [
+    {
+      "id": "start_12v",
+      "category": "12V",
+      "label": "Ссылка для Владельцев Легковых (12V)",
+      "clicks": 14,
+      "createdAt": "2026-06-09T03:00:53.422Z"
+    },
+    {
+      "id": "start_24v",
+      "category": "24V",
+      "label": "Реклама для Грузоперевозчиков (24V)",
+      "clicks": 42,
+      "createdAt": "2026-06-10T03:00:53.422Z"
+    }
+  ],
+  "consultationRequests": [
+    {
+      "id": "req_demo_1",
+      "telegramId": "12345678",
+      "firstName": "Александр (Demo)",
+      "username": "shura_demo",
+      "productId": "prod_ltc_heavy_duty_24v",
+      "productTitle": "Bi-LED линзы LTC Heavy Duty 24V",
+      "productPrice": 18900,
+      "categoryContext": "24V",
+      "requestedAt": "2026-06-11T01:00:53.422Z",
+      "status": "pending"
+    }
+  ],
+  "botSettings": {
+    "botToken": "8196737081:AAGkuvjeE2x0t6fGgKHtfq2_Eb2Jtoroi4w",
+    "managerChatId": "6314291903",
+    "botUsername": "LTCpotborbot"
+  }
+}
